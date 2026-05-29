@@ -1,0 +1,627 @@
+/* ===================================================
+   Bright redesign overrides
+   Footer keeps the original deep navy; other surfaces move to a lighter civic palette.
+   =================================================== */
+:root {
+  --footer-navy: #05111f;
+  --navy: #155e75;
+  --navy-2: #0e7490;
+  --navy-3: #0891b2;
+  --gold: #f2b84b;
+  --gold-lt: #fff3bf;
+  --cream: #f8fbff;
+  --text: #172033;
+  --text-soft: #52657a;
+  --line: #d8e7ef;
+  --bg: #f7fbff;
+  --surface: #ffffff;
+  --shadow-sm: 0 4px 16px rgba(21, 94, 117, .07);
+  --shadow-md: 0 12px 34px rgba(21, 94, 117, .11);
+  --shadow-lg: 0 22px 58px rgba(21, 94, 117, .14);
+  --color-navy: var(--navy);
+  --color-navy-dark: #0f4c5c;
+  --color-gold: var(--gold);
+  --color-gold-light: var(--gold-lt);
+  --color-line: var(--line);
+  --color-text: var(--text);
+  --color-text-soft: var(--text-soft);
+  --color-surface-soft: #eef9fb;
+  --transition: var(--t);
+}
+
+body {
+  background:
+    linear-gradient(180deg, #ffffff 0, #f7fbff 520px, #f4fbf8 100%);
+}
+
+.site-header {
+  background: rgba(255,255,255,.97) !important;
+  border-bottom-color: #c8edf0 !important;
+}
+
+.logo,
+.nav-link,
+.mega-col h4,
+.section-title,
+.section-kicker,
+.page-hero h1,
+.pta-report-container header h1,
+.pta-report-container h2,
+.pta-report-container h3,
+.report-toc-title,
+.law-card h3,
+.region-head h2,
+.acc-sum-city {
+  color: var(--navy) !important;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: #0f766e !important;
+  background: #e8f7f3 !important;
+}
+
+.btn-navy,
+.source-type-table thead th,
+.report-source-label,
+.check-table th {
+  background: #0f766e !important;
+  color: #fff !important;
+}
+
+.btn-navy:hover {
+  background: #0d9488 !important;
+}
+
+.btn-gold,
+.btn-dl:hover,
+.docs-stat-badge,
+.audience-panel-img-badge {
+  background: var(--gold) !important;
+  color: #17324d !important;
+}
+
+.btn-outline {
+  color: var(--navy) !important;
+  border-color: #9bcbd5 !important;
+}
+
+.btn-outline:hover,
+.btn-soft:hover,
+.btn-dl:hover {
+  background: #eef9fb !important;
+  border-color: #5bb8c6 !important;
+}
+
+.mobile-overlay {
+  background: rgba(15, 118, 110, .94) !important;
+}
+
+.card,
+.portal-card,
+.strength-card,
+.eq-card,
+.research-card,
+.law-card,
+.report-toc,
+.pta-report-container,
+.acc-item,
+.lc,
+.sidebar-nav,
+.domino-body,
+.law-breakdown-card,
+.case-block,
+.related-link-card,
+.step-body {
+  border-color: var(--line) !important;
+  box-shadow: var(--shadow-sm) !important;
+}
+
+.section-kicker,
+.page-hero-kicker,
+.hero-eyebrow,
+.portal-chip,
+.strength-card:not(.featured) .strength-badge,
+.issue-tag,
+.mx-law,
+.vc-law,
+.domino-law,
+.section-eyebrow {
+  background: #e8f7f3 !important;
+  border-color: #bfe8e2 !important;
+  color: #0f766e !important;
+}
+
+.page-hero,
+.issue-hero {
+  background: linear-gradient(135deg, #fafdff 0%, #e8f7ff 52%, #e7f8ee 100%) !important;
+  color: var(--text) !important;
+  border-top: none !important;
+  border-bottom: 1px solid #c8edf0 !important;
+}
+
+.page-hero::before {
+  background-image: radial-gradient(circle, rgba(14,116,144,.08) 1px, transparent 1px) !important;
+}
+
+.page-hero::after,
+.issue-hero::before,
+.issue-hero::after {
+  background: linear-gradient(135deg, rgba(255,255,255,.25), rgba(232,247,243,.55)) !important;
+}
+
+.page-hero-bg-img img {
+  filter: brightness(1.12) saturate(1.03) !important;
+}
+
+.page-hero-bg-img::after {
+  background: linear-gradient(90deg, rgba(255,255,255,.92) 0%, rgba(255,255,255,.76) 46%, rgba(255,255,255,.32) 100%) !important;
+}
+
+.page-hero h1,
+.page-hero h1 em,
+.page-hero p,
+.issue-hero h1,
+.issue-hero p {
+  color: var(--text) !important;
+  text-shadow: none !important;
+}
+
+.page-hero h1 em,
+.issue-hero h1 em {
+  color: #0f766e !important;
+}
+
+.hero-actions .btn-outline {
+  color: var(--navy) !important;
+  border-color: #9bcbd5 !important;
+}
+
+.hero-actions .btn-outline:hover {
+  background: #eef9fb !important;
+  border-color: #5bb8c6 !important;
+}
+
+.issue-hero-inner {
+  grid-template-columns: minmax(0, 1fr) 340px !important;
+}
+
+.issue-hero-eyebrow {
+  background: #e8f7f3 !important;
+  border-color: #bfe8e2 !important;
+  color: #0f766e !important;
+}
+
+.issue-hero-toc,
+.sidebar-cta,
+.three-set-item {
+  background: rgba(255,255,255,.86) !important;
+  border: 1px solid var(--line) !important;
+  box-shadow: var(--shadow-sm) !important;
+  color: var(--text) !important;
+}
+
+.issue-hero-toc .toc-label,
+.toc-link,
+.toc-link-num,
+.sidebar-cta p,
+.three-set-item,
+.ts-num,
+.ts-body,
+.ts-title {
+  color: var(--navy) !important;
+}
+
+.toc-link:hover,
+.sidebar-link:hover {
+  background: #eef9fb !important;
+}
+
+.toc-link-num {
+  background: #dff7ef !important;
+}
+
+.sidebar-cta a {
+  background: #0f766e !important;
+  color: #fff !important;
+}
+
+.law-quote,
+.law-quote-block,
+.source-note,
+.ce-evidence,
+.claim-evidence-box,
+.case-block,
+.related-links-section {
+  background: #f6fcff !important;
+  border-color: #cde7f2 !important;
+}
+
+.law-quote,
+.law-quote-block {
+  border-left-color: #0f766e !important;
+}
+
+.law-quote-label,
+.law-quote-block .lq-label {
+  color: #0f766e !important;
+}
+
+.page-banner::after {
+  background: linear-gradient(to top, rgba(255,255,255,.9) 0%, rgba(255,255,255,.34) 100%) !important;
+}
+
+.page-banner-content,
+.page-banner-kicker,
+.page-banner-title {
+  color: var(--text) !important;
+  text-shadow: none !important;
+}
+
+.page-banner-kicker {
+  color: #0f766e !important;
+}
+
+.hero-slide-wrap {
+  background: #e8f7ff !important;
+}
+
+.slide-bottom-fade {
+  background: linear-gradient(to bottom, transparent 0%, #fff 100%) !important;
+}
+
+.hero-content-wrap,
+.strengths-section,
+.docs-section,
+.research-section {
+  background: #fff !important;
+}
+
+.audience-section,
+.media-section,
+.board-page-main,
+.report-layout-section,
+.board-wrap {
+  background: #f7fbff !important;
+}
+
+.alert-banner {
+  background: linear-gradient(90deg, #fff7ed, #fef3c7) !important;
+  color: #7c2d12 !important;
+  border-bottom: 1px solid #fed7aa !important;
+}
+
+.ab-badge {
+  background: #fb923c !important;
+  color: #fff !important;
+}
+
+.ab-link {
+  background: #fff !important;
+  color: #9a3412 !important;
+  border-color: #fdba74 !important;
+}
+
+.strength-card.featured,
+.evidence-section,
+.research-featured,
+.pdf-section,
+.officer-pdf,
+.media-card-body,
+.audio-banner,
+.cta-audit,
+.verdict {
+  background: linear-gradient(135deg, #e8f7ff, #e7f8ee) !important;
+  color: var(--text) !important;
+  border-color: #c8edf0 !important;
+}
+
+.strength-card.featured h3,
+.strength-card.featured p,
+.strength-card.featured .strength-number-label,
+.evidence-section .section-title,
+.evidence-section .section-lead,
+.eq-quote,
+.eq-source,
+.eq-status-text,
+.research-featured h3,
+.research-featured p,
+.research-featured-kicker,
+.research-featured-arrow,
+.media-card-body span,
+.audio-body-label,
+.audio-body h3,
+.audio-body p,
+.audio-arrow,
+.pdf-section h2,
+.pdf-section p,
+.officer-pdf h2,
+.officer-pdf p,
+.cta-audit h2,
+.cta-audit p,
+.verdict h2,
+.verdict p {
+  color: var(--text) !important;
+}
+
+.evidence-big-stat,
+.strength-number-big,
+.research-card-arrow,
+.media-card-body svg,
+.research-card-icon {
+  color: #0f766e !important;
+  stroke: #0f766e !important;
+}
+
+.eq-card {
+  background: #fff !important;
+}
+
+.eq-card::before {
+  color: rgba(15,118,110,.12) !important;
+}
+
+.research-featured,
+.media-card,
+.audio-banner {
+  border: 1px solid var(--line) !important;
+  box-shadow: var(--shadow-sm) !important;
+}
+
+.research-card-icon,
+.resource-icon,
+.step-num,
+.lc-num,
+.guideline-icon,
+.timeline-dot,
+.flow-num {
+  background: #dff7ef !important;
+  color: #0f766e !important;
+}
+
+.portal-img-overlay {
+  background: linear-gradient(to bottom, transparent 48%, rgba(15,76,92,.58) 100%) !important;
+}
+
+.media-card.x-card .media-card-header,
+.media-card.note-card .media-card-header,
+.media-card.youtube-card .media-card-header {
+  background: #f6fcff !important;
+}
+
+.media-card-header::before {
+  filter: brightness(1.04) saturate(1.02) opacity(.46) !important;
+}
+
+.media-card-header h3,
+.media-card-header p,
+.media-logo {
+  color: var(--text) !important;
+}
+
+.docs-list-icon {
+  background: #e8f7f3 !important;
+}
+
+.footer {
+  background: var(--footer-navy) !important;
+  color: #fff !important;
+}
+
+.footer h3,
+.footer h4,
+.footer-sns-label {
+  color: var(--gold-lt) !important;
+}
+
+.footer a,
+.footer p,
+.copyright,
+.yokomusubi-meta,
+.sns-desc {
+  color: rgba(255,255,255,.78) !important;
+}
+
+.footer a:hover {
+  color: #fff !important;
+}
+
+/* Catch legacy inline dark blocks that are scattered through static pages. */
+[style*="background:var(--navy)"],
+[style*="background: var(--navy)"],
+[style*="background:linear-gradient(135deg,var(--navy)"],
+[style*="background: linear-gradient(135deg, var(--navy)"],
+[style*="background:linear-gradient(145deg,var(--navy)"],
+[style*="background: linear-gradient(145deg, var(--navy)"],
+[style*="background"][style*="rgba(5,17,31"],
+[style*="background"][style*="rgba(10,22,40"],
+[style*="background"][style*="#010912"],
+[style*="background"][style*="#071428"],
+[style*="background"][style*="#0A192F"] {
+  background: #e8f7f3 !important;
+  color: var(--text) !important;
+  border-color: var(--line) !important;
+}
+
+[style*="background:var(--navy)"] *,
+[style*="background: var(--navy)"] *,
+[style*="background:linear-gradient(135deg,var(--navy)"] *,
+[style*="background: linear-gradient(135deg, var(--navy)"] *,
+[style*="background:linear-gradient(145deg,var(--navy)"] *,
+[style*="background: linear-gradient(145deg, var(--navy)"] *,
+[style*="background"][style*="rgba(5,17,31"] *,
+[style*="background"][style*="rgba(10,22,40"] *,
+[style*="background"][style*="#010912"] *,
+[style*="background"][style*="#071428"] *,
+[style*="background"][style*="#0A192F"] * {
+  color: var(--text) !important;
+  text-shadow: none !important;
+}
+
+.footer [style*="background"],
+.footer [style*="background"] * {
+  color: #fff !important;
+}
+
+/* Top-page reference-style information hub */
+.home-info-hub {
+  background: #f7fbff;
+  border-top: 1px solid #d8e7ef;
+  border-bottom: 1px solid #d8e7ef;
+  padding: 54px 0 62px;
+}
+
+.home-info-layout {
+  width: min(calc(100% - 40px), 1240px);
+  margin-inline: auto;
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.home-info-main,
+.home-info-card,
+.legal-page-guide {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  box-shadow: var(--shadow-sm);
+}
+
+.home-info-main {
+  padding: 30px;
+}
+
+.home-info-main h2 {
+  font-family: 'Noto Serif JP', serif;
+  font-size: clamp(1.45rem, 2.5vw, 2rem);
+  line-height: 1.35;
+  color: var(--navy);
+  margin-bottom: 12px;
+}
+
+.home-info-main p {
+  color: var(--text-soft);
+  line-height: 1.85;
+  margin-bottom: 18px;
+}
+
+.home-topic-tabs,
+.legal-series-nav,
+.legal-anchor-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.home-topic-tabs a,
+.legal-series-nav a,
+.legal-anchor-nav a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 12px;
+  border: 1px solid #c8edf0;
+  border-radius: 999px;
+  background: #fafdff;
+  color: var(--navy);
+  text-decoration: none;
+  font-size: .82rem;
+  font-weight: 800;
+}
+
+.home-info-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.home-info-card {
+  padding: 20px;
+  text-decoration: none;
+  color: inherit;
+  transition: var(--t);
+}
+
+.home-info-card:hover {
+  transform: translateY(-3px);
+  border-color: #5bb8c6;
+  box-shadow: var(--shadow-md);
+}
+
+.home-info-card small,
+.legal-guide-label {
+  display: block;
+  font-size: .7rem;
+  font-weight: 900;
+  letter-spacing: .08em;
+  color: #0f766e;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.home-info-card strong {
+  display: block;
+  color: var(--navy);
+  font-size: 1rem;
+  line-height: 1.45;
+  margin-bottom: 6px;
+}
+
+.home-info-card span {
+  display: block;
+  color: var(--text-soft);
+  font-size: .84rem;
+  line-height: 1.65;
+}
+
+.legal-page-guide {
+  width: min(calc(100% - 40px), 1200px);
+  margin: 32px auto 0;
+  padding: 24px 26px;
+}
+
+.legal-page-guide h2 {
+  font-family: 'Noto Serif JP', serif;
+  font-size: clamp(1.25rem, 2.2vw, 1.65rem);
+  color: var(--navy);
+  margin-bottom: 10px;
+}
+
+.legal-page-guide p {
+  color: var(--text-soft);
+  line-height: 1.78;
+  font-size: .92rem;
+  margin: 0 0 16px;
+}
+
+.legal-guide-note {
+  margin-top: 16px;
+  padding: 12px 14px;
+  border-radius: 8px;
+  background: #fffaf0;
+  border: 1px solid #fde68a;
+  color: #7c2d12;
+  font-size: .84rem;
+  line-height: 1.7;
+}
+
+@media (max-width: 900px) {
+  .home-info-layout,
+  .issue-hero-inner {
+    grid-template-columns: 1fr !important;
+  }
+
+  .home-info-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .home-info-main,
+  .home-info-card,
+  .legal-page-guide {
+    padding: 20px;
+  }
+}
